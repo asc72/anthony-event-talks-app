@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Architecting Scalable Microservices",
+    "speakers": ["Alex Rivera", "Jordan Smith"],
+    "categories": ["Backend", "Architecture", "Cloud"],
+    "duration": 60,
+    "description": "Learn the patterns and pitfalls of building highly available microservices in the modern cloud landscape."
+  },
+  {
+    "id": 2,
+    "title": "The Future of Web Components",
+    "speakers": ["Morgan Chen"],
+    "categories": ["Frontend", "Standards"],
+    "duration": 60,
+    "description": "Explore how native Web Components are reshaping the way we build reusable UI libraries without framework lock-in."
+  },
+  {
+    "id": 3,
+    "title": "AI-Driven Development Workflows",
+    "speakers": ["Sam Taylor", "Casey Lee"],
+    "categories": ["AI", "DevOps"],
+    "duration": 60,
+    "description": "Practical insights into integrating LLMs and AI tools into your daily coding and deployment pipelines."
+  },
+  {
+    "id": 4,
+    "title": "Securing Your Supply Chain",
+    "speakers": ["Riley Quinn"],
+    "categories": ["Security", "Open Source"],
+    "duration": 60,
+    "description": "A deep dive into identifying and mitigating vulnerabilities in your third-party dependencies and build systems."
+  },
+  {
+    "id": 5,
+    "title": "Performance Optimization in Rust",
+    "speakers": ["Jamie Van"],
+    "categories": ["Systems", "Performance"],
+    "duration": 60,
+    "description": "Unlock the full potential of your hardware by leveraging Rust's zero-cost abstractions and memory safety."
+  },
+  {
+    "id": 6,
+    "title": "Designing Intuitive Developer APIs",
+    "speakers": ["Taylor Reed", "Pat Kim"],
+    "categories": ["API", "UX", "Product"],
+    "duration": 60,
+    "description": "APIs are products too. Learn how to apply user-centric design principles to your developer interfaces."
+  }
+]
